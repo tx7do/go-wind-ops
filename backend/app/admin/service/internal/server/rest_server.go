@@ -103,6 +103,7 @@ func NewRestServer(
 	ctx *bootstrap.Context,
 
 	middlewares []middleware.Middleware,
+	accessTokenChecker auth.AccessTokenChecker,
 
 	userService *service.UserService,
 	userProfileService *service.UserProfileService,
@@ -181,6 +182,10 @@ func NewRestServer(
 	if err != nil {
 		panic(err)
 	}
+
+	// 全站请求体护栏包在最外层（CORS/pprof 过滤器与路由都在其内层），
+	// 使 401/413 的判定发生在任何 body 读取之前。
+	srv.Handler = requestBodyGuard(accessTokenChecker)(srv.Handler)
 
 	// Web 终端 WS/票据端点:直接注册在 mux 上,不经过鉴权中间件
 	// (浏览器 WS 无法带 Authorization 头;鉴权在 handler 内显式完成)。

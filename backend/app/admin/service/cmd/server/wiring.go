@@ -240,6 +240,7 @@ func initApp(ctx *bootstrap.Context) (*kratos.App, func(), error) {
 	openApiGateway := server.NewOpenApiGateway(apiKeyServiceClient, buildServiceClient, distributionServiceClient, pipelineServiceClient, promotionPipelineServiceClient)
 
 	httpServer := server.NewRestServer(ctx, restMiddlewares,
+		accessTokenChecker,
 		userService, userProfileService, roleService, tenantService, orgUnitService, positionService,
 		menuService, apiService, permissionGroupService, permissionService,
 		adminPortalService, taskService,
