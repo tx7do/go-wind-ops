@@ -6,6 +6,8 @@
 [![Go Version](https://img.shields.io/badge/Go-1.26+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![Kratos](https://img.shields.io/badge/Kratos-2.9-00ADD8?logo=go&logoColor=white)](https://go-kratos.dev/)
 [![React](https://img.shields.io/badge/React-19.x-61DAFB?logo=react&logoColor=white)](https://react.dev/)
+[![Last Commit](https://img.shields.io/github/last-commit/tx7do/go-wind-ops?style=flat-square)](https://github.com/tx7do/go-wind-ops/commits/main)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)](https://makeapullrequest.com)
 
 [English](./README.en-US.md) | **中文** | [日本語](./README.ja-JP.md)
 
