@@ -11,7 +11,10 @@ GoWind Ops 处于活跃开发中，仅对 `main` 分支最新版本提供安全�
 
 ## 上报漏洞
 
-我们鼓励**私下上报**安全漏洞，避免在修复前被公开利用。请通过 GitHub 的私密漏洞上报渠道（仓库页 **Security → Report a vulnerability**）联系维护者。
+我们鼓励**私下上报**安全漏洞，避免在修复前被公开利用。**首选通过邮件上报**：
+
+- **邮件（首选）**：[yanglinbo@gmail.com](mailto:yanglinbo@gmail.com)（主题建议注明 `go-wind-ops security`）
+- **GitHub 私密上报（备选）**：仓库页 **Security → Report a vulnerability**
 
 上报时请尽量包含：
 
