@@ -2,6 +2,8 @@
 
 # GoWind Ops
 
+**すぐに使えるマルチノード運用プラットフォーム：マシン管理、プロジェクト実行、スクリプト配布、ビルドとデプロイ——4 つのことに集中**
+
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Go Version](https://img.shields.io/badge/Go-1.26+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![Kratos](https://img.shields.io/badge/Kratos-2.9-00ADD8?logo=go&logoColor=white)](https://go-kratos.dev/)

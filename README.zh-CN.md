@@ -2,6 +2,8 @@
 
 # GoWind Ops
 
+**开箱即用的多节点运维平台：管机器、跑项目、发脚本、构建分发——只把四件事做扎实**
+
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Go Version](https://img.shields.io/badge/Go-1.26+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![Kratos](https://img.shields.io/badge/Kratos-2.9-00ADD8?logo=go&logoColor=white)](https://go-kratos.dev/)

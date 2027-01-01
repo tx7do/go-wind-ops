@@ -2,6 +2,8 @@
 
 # GoWind Ops
 
+**Batteries-included multi-node operations platform: machines, projects, scripts and artifacts — four things done well, pure Go stack**
+
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Go Version](https://img.shields.io/badge/Go-1.26+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![Kratos](https://img.shields.io/badge/Kratos-2.9-00ADD8?logo=go&logoColor=white)](https://go-kratos.dev/)
